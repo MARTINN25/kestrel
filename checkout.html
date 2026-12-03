@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — KESTREL</title>
+<meta name="description" content="Checkout for KESTREL agri-drones. Demo shop, no payment is taken.">
+<meta name="theme-color" content="#0B0B0B">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="checkout">
+<div id="page">
+<div id="chrome"></div>
+
+<main id="top" class="co">
+  <header class="co-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Checkout</span></nav>
+    <h1 class="h2 split" data-now><span class="ln"><span class="ln-in">Flight plan.</span></span></h1>
+    <p class="co-demo">Demo shop · no payment is taken and nothing is shipped.</p>
+  </header>
+
+  <div class="co-empty" id="co-empty" hidden>
+    <p>Your manifest is empty.</p>
+    <a class="btn btn--red" href="index.html#fleet">Browse the fleet<svg class="ico"><use href="#i-arrow"/></svg></a>
+  </div>
+
+  <div class="co-grid" id="co-grid">
+    <form class="co-form" id="co-form" novalidate>
+      <!-- 01 -->
+      <section class="step rv" aria-labelledby="s1">
+        <div class="step-n" aria-hidden="true">01</div>
+        <div class="step-body">
+          <h2 id="s1">Contact</h2>
+          <div class="fgrid">
+            <div class="field"><label for="c-first">First name</label><input id="c-first" autocomplete="given-name" required></div>
+            <div class="field"><label for="c-last">Last name</label><input id="c-last" autocomplete="family-name" required></div>
+            <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="c-phone">Phone</label><input id="c-phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="switch-row">
+            <button type="button" class="switch" role="switch" aria-checked="false" id="biz" aria-labelledby="biz-l"></button>
+            <span id="biz-l">Buying as a business</span>
+          </div>
+          <div class="fgrid biz-fields" id="biz-fields" hidden>
+            <div class="field"><label for="c-company">Company</label><input id="c-company" autocomplete="organization"></div>
+            <div class="field"><label for="c-vat">VAT ID</label><input id="c-vat" placeholder="ATU12345678"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 -->
+      <section class="step rv" aria-labelledby="s2">
+        <div class="step-n" aria-hidden="true">02</div>
+        <div class="step-body">
+          <h2 id="s2">Delivery</h2>
+          <div class="opts" role="radiogroup" aria-label="Delivery" data-group="ship">
+            <button type="button" class="opt" role="radio" aria-checked="true" data-v="freight"><b>Freight to your farm</b><span>3–5 working days · assembled and test-flown</span><em id="ship-price">€149</em></button>
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="pickup"><b>Pick up at Vienna hub</b><span>Same week · with a test flight on site</span><em>Free</em></button>
+          </div>
+          <div class="fgrid" id="addr">
+            <div class="field field--wide"><label for="a-street">Farm address</label><input id="a-street" autocomplete="street-address" required></div>
+            <div class="field"><label for="a-zip">Postcode</label><input id="a-zip" autocomplete="postal-code" inputmode="numeric" required></div>
+            <div class="field"><label for="a-city">Town</label><input id="a-city" autocomplete="address-level2" required></div>
+            <div class="field field--wide"><span class="lbl">Country</span>
+              <div class="chips" data-group="country">
+                <button class="chip" type="button" aria-pressed="true" data-v="Austria">Austria</button>
+                <button class="chip" type="button" aria-pressed="false" data-v="Germany">Germany</button>
+                <button class="chip" type="button" aria-pressed="false" data-v="Switzerland">Switzerland</button>
+                <button class="chip" type="button" aria-pressed="false" data-v="Czechia">Czechia</button>
+              </div>
+            </div>
+          </div>
+          <div class="switch-row">
+            <button type="button" class="switch" role="switch" aria-checked="false" id="training" aria-labelledby="tr-l"></button>
+            <span id="tr-l">Extra pilot training day on your field <b class="muted">+€690</b></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 -->
+      <section class="step rv" aria-labelledby="s3">
+        <div class="step-n" aria-hidden="true">03</div>
+        <div class="step-body">
+          <h2 id="s3">Payment</h2>
+          <div class="opts opts--4" role="radiogroup" aria-label="Payment" data-group="pay">
+            <button type="button" class="opt" role="radio" aria-checked="true" data-v="card"><b>Card</b><span>Visa, Mastercard, Amex</span></button>
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="bank"><b>Bank transfer</b><span>Ships when paid</span></button>
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="invoice"><b>Invoice</b><span>Businesses · 30 days</span></button>
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="lease"><b>Leasing</b><span id="lease-note">36 months</span></button>
+          </div>
+          <p class="pay-note" id="pay-note">After you place the order you'd pay on a secure card page. In this demo nothing is charged.</p>
+          <div class="switch-row">
+            <button type="button" class="switch" role="switch" aria-checked="false" id="agree" aria-labelledby="ag-l"></button>
+            <span id="ag-l">I accept the <button type="button" class="link" data-legal="terms">terms of sale</button> and the <button type="button" class="link" data-legal="warranty">warranty</button>.</span>
+          </div>
+          <p class="form-msg" id="co-msg" role="alert"></p>
+        </div>
+      </section>
+    </form>
+
+    <aside class="co-sum hud" aria-labelledby="sum-t">
+      <h2 class="ro-k" id="sum-t">Manifest</h2>
+      <ul class="sum-list" id="sum-list"></ul>
+      <dl class="sum-rows">
+        <div><dt>Subtotal</dt><dd id="sum-sub">€0</dd></div>
+        <div><dt>Delivery</dt><dd id="sum-ship">€0</dd></div>
+        <div id="sum-tr-row" hidden><dt>Training day</dt><dd>€690</dd></div>
+        <div><dt>VAT 20%</dt><dd id="sum-vat">€0</dd></div>
+      </dl>
+      <div class="sum-total"><span>Total</span><b id="sum-total">€0</b></div>
+      <p class="sum-lease" id="sum-lease" hidden></p>
+      <button class="btn btn--red" type="submit" form="co-form" id="place">Place order<svg class="ico"><use href="#i-arrow"/></svg></button>
+    </aside>
+  </div>
+
+  <!-- confirmation -->
+  <section class="done" id="done" hidden aria-live="polite">
+    <span class="eyebrow">Order confirmed</span>
+    <h2 class="done-no" id="done-no">KS-00000</h2>
+    <p class="done-lede" id="done-lede"></p>
+    <ol class="track" id="track"></ol>
+    <div class="done-btns"><a class="btn btn--red" href="index.html">Back to home<svg class="ico"><use href="#i-arrow"/></svg></a><a class="btn btn--line" href="index.html#lens">Scan another field</a></div>
+  </section>
+</main>
+
+<div id="footer"></div>
+</div>
+
+<script src="js/catalog.js"></script>
+<script src="js/main.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

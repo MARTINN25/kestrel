@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KESTREL — Product</title>
+<meta name="description" content="KESTREL agri-drones and parts, sold direct.">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="product">
+<div id="page">
+<div id="chrome"></div>
+
+<main id="top" class="pp">
+  <section class="pp-top" aria-labelledby="pp-name">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="index.html#fleet" id="crumb-cat">Fleet</a><span>/</span><span id="crumb-name" aria-current="page">Product</span></nav>
+    <div class="pp-grid">
+      <div class="pp-gallery">
+        <div class="pp-main hud" id="pp-main"></div>
+        <div class="pp-thumbs" id="pp-thumbs" role="tablist" aria-label="Product photos"></div>
+      </div>
+      <div class="pp-info">
+        <p class="fi-tag" id="pp-tag"></p>
+        <h1 class="pp-name" id="pp-name"></h1>
+        <p class="pp-lede" id="pp-lede"></p>
+        <dl class="fi-specs" id="pp-hero"></dl>
+        <div class="pp-buy">
+          <div class="pp-price"><b id="pp-price"></b><small>excl. VAT</small></div>
+          <div class="pp-row">
+            <div class="qty qty--lg"><button type="button" id="q-minus" aria-label="Fewer"><svg class="ico"><use href="#i-minus"/></svg></button><span id="q-val" aria-live="polite">1</span><button type="button" id="q-plus" aria-label="More"><svg class="ico"><use href="#i-plus"/></svg></button></div>
+            <button class="btn btn--red" type="button" id="pp-add">Add to cart<svg class="ico"><use href="#i-plus"/></svg></button>
+          </div>
+          <a class="btn btn--line" href="checkout.html" id="pp-buy">Buy now<svg class="ico"><use href="#i-arrow"/></svg></a>
+          <ul class="pp-perks"><li id="pp-ship"></li><li>Two-year warranty</li><li>Leasing from 36 months at checkout</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pp-detail" aria-label="Details">
+    <div class="pp-box rv">
+      <h2 class="ro-k">In the box</h2>
+      <ul id="pp-box"></ul>
+    </div>
+    <div class="pp-specs rv" style="--d:1">
+      <h2 class="ro-k">Specifications</h2>
+      <dl id="pp-specs"></dl>
+    </div>
+  </section>
+
+  <section class="pp-related" aria-labelledby="rel-t">
+    <header class="sec-head sec-head--row">
+      <span class="eyebrow rv">Works with</span>
+      <h2 class="h2 split" id="rel-t"><span class="ln"><span class="ln-in">Complete the kit.</span></span></h2>
+    </header>
+    <div class="rel-grid" id="rel-grid"></div>
+  </section>
+</main>
+
+<div id="footer"></div>
+</div>
+
+<script src="js/catalog.js"></script>
+<script src="js/main.js"></script>
+<script src="js/product.js"></script>
+</body>
+</html>

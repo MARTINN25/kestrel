@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KESTREL — Agri-drones, sold direct</title>
+<meta name="description" content="KESTREL builds agricultural drones and sells them direct: scout, sprayer, heavy lifter, parts and power, priced online.">
+<meta name="theme-color" content="#0B0B0B">
+<meta property="og:title" content="KESTREL — Read the field. Then fly it.">
+<meta property="og:image" content="assets/img/p/k2-1.webp">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="home">
+<div id="page">
+<div id="chrome"></div>
+
+<main id="top">
+  <!-- 01 Hero -->
+  <section class="hero" id="hero" aria-label="Intro">
+    <div class="hero-media" aria-hidden="true">
+      <img src="assets/img/hero-poster.jpg" alt="" width="1280" height="720" fetchpriority="high">
+      <video id="hero-video" muted loop playsinline preload="none" data-src-lg="assets/video/hero-720.mp4" data-src-sm="assets/video/hero-540.mp4"></video>
+    </div>
+    <div class="hero-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="scanline" aria-hidden="true"></div>
+
+    <div class="hero-meta hero-in" style="--d:0">
+      <span>Series K / 2026</span>
+      <span>Live · K2 Sprayer over winter wheat</span>
+    </div>
+
+    <aside class="telemetry" aria-label="Live flight data">
+      <div class="tm hud hero-in" style="--d:3">
+        <span class="tm-k">Flow</span>
+        <b><span data-tick="16.2" data-min="14.8" data-max="17.6" data-dec="1">16.2</span><small>L/min</small></b>
+        <span class="tm-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div class="tm hud hero-in" style="--d:4">
+        <span class="tm-k">Coverage</span>
+        <b><span data-tick="21.4" data-min="19.6" data-max="23.0" data-dec="1" data-meter="cov-meter">21.4</span><small>ha/h</small></b>
+        <span class="tm-meter" aria-hidden="true"><i id="cov-meter"></i></span>
+      </div>
+      <div class="tm tm--3 hud hero-in" style="--d:5">
+        <span class="tm-k">Droplet</span>
+        <b><span data-tick="118" data-min="104" data-max="132" data-dec="0">118</span><small>µm</small></b>
+        <span class="tm-k tm-ok">Wind 2.8 m/s · OK</span>
+      </div>
+    </aside>
+
+    <div class="hero-body">
+      <h1 class="hero-title split" id="hero-title">
+        <span class="ln"><span class="ln-in">Read the field.</span></span>
+        <span class="ln"><span class="ln-in red">Then fly it.</span></span>
+      </h1>
+      <div class="hero-row">
+        <p class="hero-lede hero-in" style="--d:6">Agri-drones you can buy direct. Three machines, parts and power, priced online and shipped ready to fly.</p>
+        <div class="hero-cta hero-in" style="--d:7">
+          <a class="btn btn--red" href="#fleet">Shop the fleet<svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--line" href="#lens"><svg class="ico"><use href="#i-scan"/></svg>Scan a field</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Fleet -->
+  <section class="fleet fit" id="fleet" aria-labelledby="fleet-t">
+    <header class="sec-head sec-head--row">
+      <span class="eyebrow rv">01 / The fleet</span>
+      <h2 class="h2 split" id="fleet-t"><span class="ln"><span class="ln-in">Three machines.</span></span></h2>
+      <p class="lede rv" style="--d:1">One reads the field, two work it. Pick a model to see what it does.</p>
+    </header>
+    <div class="fleet-grid">
+      <div class="fleet-tabs rv" role="tablist" aria-label="Drone models" id="fleet-tabs"></div>
+      <div class="fleet-stage hud rv" style="--d:1">
+        <span class="fleet-code" id="fleet-code" aria-hidden="true">K2</span>
+        <div class="fleet-imgs" id="fleet-imgs"></div>
+      </div>
+      <div class="fleet-info rv" style="--d:2" id="fleet-info" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- 03 Field lens -->
+  <section class="lens-sec fit" id="lens" aria-labelledby="lens-t">
+    <header class="sec-head sec-head--row">
+      <span class="eyebrow rv">02 / Field lens</span>
+      <h2 class="h2 split" id="lens-t"><span class="ln"><span class="ln-in">See what eyes miss.</span></span></h2>
+      <p class="lede rv" style="--d:1">Move across the field. The lens shows crop stress the way a K1 Scout sees it, so the sprayer only doses where it matters.</p>
+    </header>
+    <div class="lens-grid">
+      <div class="lens hud rv" id="lens-stage" style="--d:1">
+        <img class="lens-base" src="assets/img/field-bw.webp" alt="Aerial photo of a crop field in rows" width="1600" height="1199" loading="lazy">
+        <img class="lens-scan" src="assets/img/field-scan.webp" alt="" width="1600" height="1199" loading="lazy" aria-hidden="true">
+        <div class="lens-ring" aria-hidden="true"><i></i></div>
+        <div class="lens-tag" aria-hidden="true"><span id="lt-zone">C-14</span><b id="lt-val">62%</b></div>
+        <span class="lens-hint">Move to scan</span>
+      </div>
+      <div class="lens-side rv" style="--d:2">
+        <div class="ro hud"><span class="ro-k">Zone</span><b class="ro-v" id="ro-zone">C-14</b></div>
+        <div class="ro hud"><span class="ro-k">Crop stress</span><b class="ro-v"><span id="ro-stress">62</span><small>%</small></b><span class="ro-bar" aria-hidden="true"><i id="ro-bar"></i></span></div>
+        <div class="ro hud"><span class="ro-k">Suggested dose</span><b class="ro-v"><span id="ro-dose">+18</span><small>%</small></b><span class="ro-k" id="ro-note">Spot-spray this zone</span></div>
+        <div class="legend" aria-hidden="true"><span>Healthy</span><i></i><span>Stressed</span></div>
+        <div class="lens-btns"><button class="btn btn--line" type="button" id="lens-full" aria-pressed="false"><svg class="ico"><use href="#i-scan"/></svg><span>Full scan</span></button></div>
+        <p class="lens-note">From a real aerial photo with the excess-green vegetation index. The K1 Scout does the same with multispectral bands.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Numbers (red) -->
+  <section class="stats" aria-label="Results in the field">
+    <div class="stats-in">
+      <div class="stat rv"><b><span data-count="-43">0</span>%</b><span>chemicals, when the map decides the dose</span></div>
+      <div class="stat rv" style="--d:1"><b><span data-count="21">0</span> ha/h</b><span>with one K2, no tractor tracks in the crop</span></div>
+      <div class="stat rv" style="--d:2"><b>±<span data-count="1">0</span> cm</b><span>RTK accuracy from the Field Station</span></div>
+    </div>
+  </section>
+
+  <!-- 05 Parts & power (light) -->
+  <section class="parts" id="parts" aria-labelledby="parts-t">
+    <header class="sec-head sec-head--row">
+      <span class="eyebrow rv">03 / Parts &amp; power</span>
+      <h2 class="h2 split" id="parts-t"><span class="ln"><span class="ln-in">Keep them flying.</span></span></h2>
+      <p class="lede rv" style="--d:1">Everything the fleet needs between the truck and the field. Ships in 48 hours.</p>
+    </header>
+    <div class="parts-grid" id="parts-grid"></div>
+  </section>
+
+  <!-- 06 Fleet calculator -->
+  <section class="calc" id="calc" aria-labelledby="calc-t">
+    <header class="sec-head sec-head--row">
+      <span class="eyebrow rv">04 / Fleet calculator</span>
+      <h2 class="h2 split" id="calc-t"><span class="ln"><span class="ln-in">Hectares in.</span></span><span class="ln"><span class="ln-in red">Kit out.</span></span></h2>
+      <p class="lede rv" style="--d:1">Tell us the field. We size the fleet, the power and the days it takes.</p>
+    </header>
+    <div class="calc-grid">
+      <form class="calc-form rv" id="calc-form" onsubmit="return false">
+        <div class="calc-ha">
+          <label for="ha" class="ro-k">Area to treat</label>
+          <output id="ha-out" for="ha"><b>180</b> ha</output>
+          <input type="range" id="ha" min="20" max="1200" step="10" value="180" aria-describedby="ha-out">
+          <div class="calc-scale" aria-hidden="true"><span>20</span><span>600</span><span>1,200 ha</span></div>
+        </div>
+        <fieldset class="grp">
+          <legend class="ro-k">Crop</legend>
+          <div class="chips" data-group="crop">
+            <button class="chip" type="button" aria-pressed="true" data-v="cereal">Cereals</button>
+            <button class="chip" type="button" aria-pressed="false" data-v="corn">Corn</button>
+            <button class="chip" type="button" aria-pressed="false" data-v="vine">Vineyard</button>
+            <button class="chip" type="button" aria-pressed="false" data-v="orchard">Orchard</button>
+          </div>
+        </fieldset>
+        <fieldset class="grp">
+          <legend class="ro-k">Spray window per day</legend>
+          <div class="chips" data-group="window">
+            <button class="chip" type="button" aria-pressed="false" data-v="4">4 h</button>
+            <button class="chip" type="button" aria-pressed="true" data-v="6">6 h</button>
+            <button class="chip" type="button" aria-pressed="false" data-v="8">8 h</button>
+          </div>
+        </fieldset>
+      </form>
+      <div class="manifest hud rv" style="--d:1" aria-live="polite">
+        <div class="manifest-head"><span class="ro-k">Recommended kit</span><span class="ro-k" id="calc-days">1 day</span></div>
+        <ul class="manifest-list" id="calc-list"></ul>
+        <div class="manifest-total"><span>Kit total</span><b id="calc-total">€0</b></div>
+        <button class="btn btn--red" type="button" id="calc-add">Add kit to cart<svg class="ico"><use href="#i-plus"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 Support -->
+  <section class="support" id="support" aria-labelledby="sup-t">
+    <div class="support-side">
+      <span class="eyebrow rv">05 / Support</span>
+      <h2 class="h2 split" id="sup-t"><span class="ln"><span class="ln-in">We fly</span></span><span class="ln"><span class="ln-in">with you.</span></span></h2>
+      <div class="svc">
+        <div class="svc-row rv"><b>01</b><div><h3>Pilot training</h3><p>One or two days on your own field, included with every sprayer.</p></div></div>
+        <div class="svc-row rv" style="--d:1"><b>02</b><div><h3>Service plan</h3><p>Yearly check, firmware and a loan drone while yours is in the shop.</p></div></div>
+        <div class="svc-row rv" style="--d:2"><b>03</b><div><h3>Parts in 48 h</h3><p>Nozzles, props and arms ship from Vienna the same day you order.</p></div></div>
+      </div>
+    </div>
+    <div class="faq rv" id="faq">
+      <h3 class="ro-k">Questions farmers ask</h3>
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">Do I need a licence to fly a sprayer?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>In the EU spray drones fly in the "specific" category. We prepare the operations manual and risk assessment with you, and training covers the pilot exam.</p></div></div></div>
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">How many hectares does one battery cover?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>About 3–4 ha with a K2 on cereals. With a Power Hub charging in the truck you swap and fly again in under a minute.</p></div></div></div>
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">Can I lease instead of buying?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>Yes. Pick "Leasing" at checkout: 36 months, the drone is serviced for the full term and you can buy it out at the end.</p></div></div></div>
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">What happens if a drone crashes?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>The service plan includes one repair a year. Without it, we quote within a day and send a loan drone if you are mid-season.</p></div></div></div>
+      <div class="acc"><button class="acc-q" type="button" aria-expanded="false">Does it work with my farm software?<i aria-hidden="true"></i></button><div class="acc-a"><div><p>Maps export as Shapefile and ISOXML, so they open in most farm management systems and tractor terminals.</p></div></div></div>
+    </div>
+  </section>
+
+  <!-- 08 Demo booking -->
+  <section class="demo" id="demo" aria-labelledby="demo-t">
+    <div class="demo-media" aria-hidden="true"><img src="assets/img/p/k3-1.webp" alt="" width="1400" height="1050" loading="lazy"></div>
+    <div class="demo-in">
+      <span class="eyebrow rv">06 / Field demo</span>
+      <h2 class="h2 split" id="demo-t"><span class="ln"><span class="ln-in">See it fly</span></span><span class="ln"><span class="ln-in red">on your field.</span></span></h2>
+      <form class="demo-form rv" id="demo-form" novalidate>
+        <div class="field"><label for="d-name">Name</label><input id="d-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="d-email">Email</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field field--wide"><span class="lbl">Farm size</span>
+          <div class="chips" data-group="farm">
+            <button class="chip" type="button" aria-pressed="false" data-v="&lt; 100 ha">&lt; 100 ha</button>
+            <button class="chip" type="button" aria-pressed="true" data-v="100–500 ha">100–500 ha</button>
+            <button class="chip" type="button" aria-pressed="false" data-v="500+ ha">500+ ha</button>
+          </div>
+        </div>
+        <div class="field field--wide"><label for="d-region">Region or town</label><input id="d-region" name="region" autocomplete="address-level2" required></div>
+        <button class="btn btn--red" type="submit">Book a demo<svg class="ico"><use href="#i-arrow"/></svg></button>
+        <p class="form-msg" id="demo-msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<div id="footer"></div>
+</div>
+
+<script src="js/catalog.js"></script>
+<script src="js/field-grid.js"></script>
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
